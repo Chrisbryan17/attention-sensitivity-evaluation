@@ -1,0 +1,55 @@
+{
+  "portfolio_ids": [
+    "P-068"
+  ],
+  "archive_name": "turboquant_attention_aware_v6.zip",
+  "archive_sha256": "48936ff0da2a7ab04f2afd091c606610e54e40521ce94567820a119ba60ac971",
+  "extracted_symbols": [
+    {
+      "archive_member": "turboquant_attention_research/reference_v3.py",
+      "member_sha256": "df1d46357445f3e3f405410bedfd420fa312b12c82401eb71178e8421452c10d",
+      "symbol": "causal_mask_scores",
+      "start_line": 131,
+      "end_line": 137,
+      "snippet_sha256": "d7db528104e2ccfbc123c52ba8198ad12545a071e67659655097180e06d03a1f",
+      "symbol_body_modifications": "none"
+    },
+    {
+      "archive_member": "turboquant_attention_research/reference_v3.py",
+      "member_sha256": "df1d46357445f3e3f405410bedfd420fa312b12c82401eb71178e8421452c10d",
+      "symbol": "fp_attention",
+      "start_line": 140,
+      "end_line": 146,
+      "snippet_sha256": "a7e9ebe04b9783f9ffeb86e90689461c1e7e237656a8a0a497ce9c5de1315a4e",
+      "symbol_body_modifications": "none"
+    },
+    {
+      "archive_member": "turboquant_attention_research/attention_aware.py",
+      "member_sha256": "8beebe2f33a0f50b306459a9a37ccee42770503fafa2875037ef557aa199e4ab",
+      "symbol": "AttentionTrace",
+      "start_line": 30,
+      "end_line": 35,
+      "snippet_sha256": "16900cc48f0a42ad1f5c8bba03f6fe2abca80687d979a3b4d5b50dddc614cb6b",
+      "symbol_body_modifications": "none"
+    },
+    {
+      "archive_member": "turboquant_attention_research/attention_aware.py",
+      "member_sha256": "8beebe2f33a0f50b306459a9a37ccee42770503fafa2875037ef557aa199e4ab",
+      "symbol": "exact_attention_sensitivity",
+      "start_line": 49,
+      "end_line": 87,
+      "snippet_sha256": "0b1aeae83919f367949343972ac7f492f830d4e672a7914cf499e39d3503e2c6",
+      "symbol_body_modifications": "none"
+    }
+  ],
+  "modifications": "packaging imports/constants only; symbol bodies unchanged",
+  "excluded": [
+    "full model harness",
+    "quantizer",
+    "checkpoints",
+    "tokenizers",
+    "external data",
+    "private source history"
+  ],
+  "status": "Selected source snapshot; technical verification is limited to the documented tests."
+}
